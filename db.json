@@ -1,0 +1,46 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Joao",
+      "email": "joao@email.com",
+      "password": "123456"
+    },
+    {
+      "id": 2,
+      "name": "Maria",
+      "email": "maria@email.com",
+      "password": "123456"
+    },
+    {
+      "name": "Caio",
+      "email": "caio@email.com",
+      "password": "12239013",
+      "id": 3
+    },
+    {
+      "name": "kkaio",
+      "email": "kaio@email.com",
+      "password": "123456",
+      "id": 4
+    },
+    {
+      "name": "kkaio",
+      "email": "kaio@email.com",
+      "password": "123456",
+      "id": 5
+    },
+    {
+      "name": "kkaio",
+      "email": "kaio@email.com",
+      "password": "123456",
+      "id": 6
+    },
+    {
+      "name": "Cleiton",
+      "email": "cleiton@email.com",
+      "password": "123456",
+      "id": 7
+    }
+  ]
+}
