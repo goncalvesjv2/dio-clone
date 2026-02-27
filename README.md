@@ -1,30 +1,44 @@
-# 🖥️ DIO Clone
+# DIO Clone
 
-Clone da plataforma da DIO, desenvolvido com React.js, Styled-components e React Router, com páginas de Home, Login, Cadastro e Feed, incluindo cards de projetos e ranking de usuários.
+Clone da plataforma da DIO desenvolvido com React, Styled-components e React Router, baseado em protótipo criado no Figma.  
+A aplicação simula um fluxo real de autenticação com cadastro e login de usuários.
 
-## 🚀 Tecnologias utilizadas
+🔗 **Protótipo no Figma:**  
+https://www.figma.com/design/fvjQQNtqaUdpuNixvCZVav/DIO-CLONE?node-id=0-1&p=f&t=x8SXC2ltwD8aHKdq-0
 
-- React.js
+## 🚀 Tecnologias Utilizadas
+
+- React
 - JavaScript
 - Axios
 - Styled-components
-- React Router
+- React Router DOM
 - React Hook Form
 - Yup (validação de formulários)
-- API local para usuários (json-server)
+- json-server (simulação de API REST)
 
 ## 🖥️ Funcionalidades
 
-- Página Home com banner e chamada para cadastro/login
-- Página de Login com validação de formulário e integração com API local
-- Página de Cadastro com validação de formulário e criação de usuário via API
-- Feed com cards de projetos, incluindo título, descrição, hashtags e likes
-- Ranking de usuários com barra de progresso indicando percentual de pontos
-- Header dinâmico que altera elementos dependendo se o usuário está autenticado
-- Componentes reutilizáveis: Button, Input, Card, UserInfo
-- Estilização completa com Styled-components
-- Gerenciamento de estado e formulários com React Hook Form
-- Navegação entre páginas usando React Router
+- Página **Home** com banner e chamada para cadastro/login
+- Página de **Login** com validação de formulário e integração com API simulada
+- Página de **Cadastro** com criação de usuário via API
+- **Feed** com cards de projetos (título, descrição, hashtags e likes)
+- **Ranking de usuários** com barra de progresso baseada em pontuação
+- Header dinâmico conforme estado de autenticação
+- Componentes reutilizáveis: Button, Input, Card e UserInfo
+- Gerenciamento de formulários com React Hook Form
+- Navegação entre páginas com React Router
+- Estilização utilizando Styled-components
+
+## Simulação de Back-End
+
+O projeto utiliza o **json-server** para simular uma API REST, permitindo operações básicas de leitura e criação de usuários.
+Os dados são armazenados localmente para simular persistência e comunicação cliente-servidor.
+
+### 📡 Métodos HTTP utilizados
+
+- `GET`
+- `POST`
 
 ## ▶️ Como executar o projeto
 
